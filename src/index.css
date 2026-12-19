@@ -1,0 +1,65 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&display=swap");
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+@theme {
+  --font-sans: "Inter", ui-sans-system, system-ui, sans-serif;
+  --font-serif: "Newsreader", Georgia, "Times New Roman", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-[#070b11] text-slate-200 antialiased;
+  font-family: var(--font-sans);
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+/* Scientific range sliders */
+.seis-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 22px;
+  background: transparent;
+  cursor: pointer;
+}
+.seis-slider::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 9999px;
+  background: linear-gradient(to right, rgba(251, 191, 36, 0.75), rgba(71, 85, 105, 0.9));
+}
+.seis-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  margin-top: -6px;
+  height: 16px;
+  width: 16px;
+  border-radius: 9999px;
+  background: #f8fafc;
+  border: 2px solid #f59e0b;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.6);
+}
+.seis-slider::-moz-range-track {
+  height: 4px;
+  border-radius: 9999px;
+  background: rgba(71, 85, 105, 0.9);
+}
+.seis-slider::-moz-range-thumb {
+  height: 14px;
+  width: 14px;
+  border-radius: 9999px;
+  background: #f8fafc;
+  border: 2px solid #f59e0b;
+}
+
+/* KaTeX inherits theme colour */
+.katex {
+  color: #e2e8f0;
+  font-size: 1.08em;
+}
